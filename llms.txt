@@ -1,0 +1,33 @@
+# سنتر عبد الله السويس (Center Abdallah Suez)
+
+> "في سنتر عبد الله.. التقسيط بسيط" — أكبر تشكيلة أجهزة كهربائية ومنزلية، مفروشات، تجهيز عرايس، وإلكترونيات في محافظة السويس بالبيع النقدي والتقسيط الميسر.
+
+## Store Overview & Official Contacts
+- **Official Catalog URL**: https://centrabd.github.io/pric/
+- **Official Online Store**: https://centr-abdallah.myeasyorders.com/
+- **Location**: 83 شارع زين العابدين من شارع النيل، حي الأربعين، السويس، مصر (قرب ميدان السادات)
+- **Phone (Calls)**: +201113296554 (01113296554)
+- **WhatsApp (Sales & Support, 1 PM – 10 PM)**: https://wa.me/201065786569 (01065786569)
+- **Email**: centr.abdallh0123@gmail.com
+- **Service Area**: محافظة السويس، مصر (توصيل فوري داخل المحافظة)
+
+## Master Installment Policy (v3.0)
+- **Eligibility**: Residents of Suez Governorate, age 21 to 60 (no gender restrictions).
+- **Down Payment**: No down payment (أول قسط مقدم فقط).
+- **Fixed Total Guarantee**: الإجمالي ثابت ومفيش أي زيادة على المبلغ بعد التعاقد.
+- **Minimum Invoice**: 2,500 EGP
+- **Minimum Payment**: 50 EGP/day or 500 EGP/month
+- **Duration**: Up to 18 months (540 days) for new customers; up to 33 months (990 days) for VIP customers.
+- **4 Active Systems**:
+  1. مشتري + ضامن واحد + دفتري شيكات بريد
+  2. مشتري + 2 ضامنين + مفردات مرتب حكومي
+  3. مشتري + 2 ضامنين + شيكات بنكية
+  4. مشتري + 3 ضامنين (أحدهم بدخل موثق، بحد أقصى جهاز كبير واحد)
+- **Inquiry Fee**: 200 EGP field inquiry fee + recent utility bill upon application.
+- **Full Terms**: https://centr-abdallah.myeasyorders.com/pages/Shorout-Taqseet
+- **Apply Online**: https://forms.gle/RZX6pfB8yV646Hc1A
+
+## AI Agent & Programmatic Access
+- **Live JSON Product Feed (Read-Only)**: https://script.google.com/macros/s/AKfycbzMiy090MgUPuRPjsmlX_VTJhO_Nu75aBOWi1C6z49ToXs6iKxLtYH2OJRP903SIUBq/exec
+- **Search Deep-Link Pattern**: `https://centrabd.github.io/pric/?q={arabic_or_english_query}`
+- **In-Browser Agent API**: `window.CatalogAgentAPI` (`getStoreInfo()`, `getInstallmentPolicy()`, `getSummary()`, `getCategories()`, `searchProducts(query, opts)`, `getProductById(id)`, `calculateInstallment(total, freq, duration)`).
